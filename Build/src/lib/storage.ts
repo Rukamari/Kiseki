@@ -10,7 +10,7 @@ export interface PackageStore {
   readonly kind: string;
 }
 
-const DB_NAME = 'htmltrack';
+const DB_NAME = 'kiseki';
 const DB_VERSION = 1;
 const STORE = 'packages';
 
@@ -102,7 +102,7 @@ class IndexedDbStore implements PackageStore {
   }
 }
 
-const LS_KEY = 'htmltrack.packages';
+const LS_KEY = 'kiseki.packages';
 
 class LocalStorageStore implements PackageStore {
   readonly kind = 'localstorage';

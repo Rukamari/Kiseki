@@ -17,7 +17,7 @@ function getApiBase(): string {
   const configured = import.meta.env.VITE_API_URL;
   if (configured) return configured.replace(/\/$/, '');
   if (import.meta.env.DEV) return '';
-  return 'https://htmltrack-worker.neeljaiswal23.workers.dev';
+  return 'https://kiseki-worker.neeljaiswal23.workers.dev';
 }
 
 export const isMockMode = (): boolean =>

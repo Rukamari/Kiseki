@@ -1,5 +1,5 @@
 {
-  "name": "htmltrack",
+  "name": "kiseki",
   "version": "1.0.0",
   "description": "Package tracking app with React and a clean UI.",
   "type": "module",
@@ -15,14 +15,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HTMLToolkit/HTMLTrack.git"
+    "url": "git+https://github.com/Rukamari/Kiseki.git"
   },
   "author": "NellowTCS",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/HTMLToolkit/HTMLTrack/issues"
+    "url": "https://github.com/Rukamari/Kiseki/issues"
   },
-  "homepage": "https://github.com/HTMLToolkit/HTMLTrack#readme",
+  "homepage": "https://github.com/Rukamari/Kiseki#readme",
   "dependencies": {
     "lucide-react": "^0.263.1",
     "maplibre-gl": "^5.24.0",

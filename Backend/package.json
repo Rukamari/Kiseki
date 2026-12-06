@@ -1,7 +1,7 @@
 {
-  "name": "htmltrack-worker",
+  "name": "kiseki-worker",
   "version": "1.0.0",
-  "description": "HTMLTrack Cloudflare Workers backend",
+  "description": "Kiseki Cloudflare Workers backend",
   "main": "dist/index.js",
   "scripts": {
     "build": "vite build",

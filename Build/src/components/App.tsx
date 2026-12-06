@@ -59,7 +59,7 @@ export default function App() {
   packagesRef.current = packages;
 
   useEffect(() => {
-    const stored = localStorage.getItem('htmltrack.theme');
+    const stored = localStorage.getItem('kiseki.theme');
     if (stored === 'light' || stored === 'dark' || stored === 'auto') {
       setThemeMode(stored);
     }
@@ -340,7 +340,7 @@ export default function App() {
     const order: ThemeMode[] = ['auto', 'light', 'dark'];
     const next = order[(order.indexOf(themeMode) + 1) % order.length];
     setThemeMode(next);
-    localStorage.setItem('htmltrack.theme', next);
+    localStorage.setItem('kiseki.theme', next);
   };
 
   const activeCount = useMemo(
@@ -391,7 +391,7 @@ export default function App() {
       <header className={styles.header}>
         <div className={styles.headerContent}>
           <div className={styles.brand}>
-            <h1>HTMLTrack</h1>
+            <h1>Kiseki</h1>
             <span className={styles.tagline}>
               {loaded
                 ? `${packages.length} parcel${packages.length === 1 ? '' : 's'} · ${activeCount} in transit`
