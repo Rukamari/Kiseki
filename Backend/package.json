@@ -6,6 +6,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "wrangler dev",
+    "preview": "wrangler versions upload",
     "deploy": "wrangler deploy",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
